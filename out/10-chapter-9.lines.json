@@ -174,13 +174,13 @@
 "who": "Walt",
 "text": "You coming or not?",
 "t0": 272.21,
-"t1": 273.99
+"t1": 274.0
 },
 {
 "p": 17,
 "who": "Kambria Narrator",
 "text": "Walt said from the passenger seat.",
-"t0": 273.99,
+"t0": 274.0,
 "t1": 276.04
 },
 {
@@ -216,13 +216,13 @@
 "who": "Kambria Narrator",
 "text": "And the feet were a mottled mix of iron gray and the reddish brown of clay, streaked together but not blended. Even from across the path, she could see where the two colors met and didn't hold.",
 "t0": 340.88,
-"t1": 353.41
+"t1": 353.42
 },
 {
 "p": 24,
 "who": "Kambria Narrator",
 "text": "Beside the left foot, on the grass, lay a single gray boulder.",
-"t0": 353.86,
+"t0": 353.87,
 "t1": 357.8
 },
 {
@@ -237,13 +237,13 @@
 "who": "Walt",
 "text": "Told you,",
 "t0": 360.26,
-"t1": 361.24
+"t1": 361.25
 },
 {
 "p": 26,
 "who": "Kambria Narrator",
 "text": "Walt said.",
-"t0": 361.24,
+"t0": 361.25,
 "t1": 362.22
 },
 {
@@ -265,728 +265,728 @@
 "who": "Kambria Narrator",
 "text": "It was the newest of her notebooks, the ninth since she and Angela had started meeting at the dinner table. She uncapped her pen and dated a fresh page: *October 19, 2026.* Under it she wrote: *The image on the Mall.* Then, beneath that, in smaller letters: *The sign says over 4,000 years. Wrong. Daniel was taken to Babylon around 605 BC. The dream was about 603 BC. That's roughly twenty-six hundred years ago.*",
 "t0": 389.11,
-"t1": 421.04
+"t1": 421.02
 },
 {
 "p": 30,
 "who": "Kambria Narrator",
 "text": "Walt was reading over her shoulder.",
-"t0": 421.49,
-"t1": 423.53
+"t0": 421.47,
+"t1": 423.52
 },
 {
 "p": 30,
 "who": "Walt",
 "text": "Good,",
-"t0": 423.53,
-"t1": 424.32
+"t0": 423.52,
+"t1": 424.3
 },
 {
 "p": 30,
 "who": "Kambria Narrator",
 "text": "he said.",
-"t0": 424.32,
-"t1": 425.2
+"t0": 424.3,
+"t1": 425.19
 },
 {
 "p": 30,
 "who": "Walt",
 "text": "Write it down right. God has His appointed times, Kambria. If they don't understand Daniel's visions, they'll never understand the full Revelation of Jesus Christ.",
-"t0": 425.2,
-"t1": 435.9
+"t0": 425.19,
+"t1": 435.88
 },
 {
 "p": 31,
 "who": "Kambria",
 "text": "What do you mean?",
-"t0": 436.35,
-"t1": 437.38
+"t0": 436.33,
+"t1": 437.36
 },
 {
 "p": 32,
 "who": "Walt",
 "text": "Later,",
-"t0": 437.83,
-"t1": 438.61
+"t0": 437.81,
+"t1": 438.6
 },
 {
 "p": 32,
 "who": "Kambria Narrator",
 "text": "Walt said. He was looking up at the gold head.",
-"t0": 438.61,
-"t1": 441.47
+"t0": 438.6,
+"t1": 441.45
 },
 {
 "p": 32,
 "who": "Walt",
 "text": "When I've got my breath.",
-"t0": 441.47,
-"t1": 443.18
+"t0": 441.45,
+"t1": 443.16
 },
 {
 "p": 33,
 "who": "Kambria Narrator",
 "text": "People were stopping on the path to look at it. A family from out of town took turns posing in front of the platform. Two teenagers took a selfie with the gold head over their shoulders. A man in a Georgetown sweatshirt walked all the way around it and came back and stood next to Walt with his hands in his pockets.",
-"t0": 443.63,
-"t1": 462.56
+"t0": 443.61,
+"t1": 462.55
 },
 {
 "p": 34,
 "who": "Man",
 "text": "What's it supposed to be?",
-"t0": 463.01,
-"t1": 464.46
+"t0": 463.0,
+"t1": 464.45
 },
 {
 "p": 34,
 "who": "Kambria Narrator",
 "text": "he asked.",
-"t0": 464.46,
-"t1": 465.42
+"t0": 464.45,
+"t1": 465.41
 },
 {
 "p": 35,
 "who": "Kambria Narrator",
 "text": "Walt tipped his head back and regarded the statue.",
-"t0": 465.87,
-"t1": 469.0
+"t0": 465.86,
+"t1": 468.98
 },
 {
 "p": 36,
 "who": "Walt",
 "text": "Every kingdom that ever thought it was going to last forever,",
-"t0": 469.45,
-"t1": 472.99
+"t0": 469.43,
+"t1": 472.98
 },
 {
 "p": 36,
 "who": "Kambria Narrator",
 "text": "he said.",
-"t0": 472.99,
-"t1": 473.88
+"t0": 472.98,
+"t1": 473.86
 },
 {
 "p": 37,
 "who": "Kambria Narrator",
 "text": "The man laughed, a little uncertainly, and walked on.",
-"t0": 474.33,
-"t1": 477.57
+"t0": 474.31,
+"t1": 477.55
 },
 {
 "p": 39,
 "who": "Kambria Narrator",
 "text": "They sat on a bench across the path, and Walt took a small black Bible out of the inside pocket of his jacket. Its cover was cracked and soft with age, and its pages were thin as onion skin. He found the place without looking for it.",
-"t0": 479.62,
-"t1": 495.24
+"t0": 479.6,
+"t1": 495.23
 },
 {
 "p": 40,
 "who": "Kambria Narrator",
 "text": "*This image's head was of fine gold, his breast and his arms of silver, his belly and his thighs of brass, His legs of iron, his feet part of iron and part of clay. (Daniel 2:32 through 33)*",
-"t0": 495.69,
-"t1": 510.48
+"t0": 495.68,
+"t1": 510.46
 },
 {
 "p": 41,
 "who": "Walt",
 "text": "Head of gold. Babylon.",
-"t0": 510.93,
-"t1": 512.82
+"t0": 510.91,
+"t1": 512.8
 },
 {
 "p": 41,
 "who": "Kambria Narrator",
 "text": "He pointed up with one crooked finger.",
-"t0": 512.82,
-"t1": 515.05
+"t0": 512.8,
+"t1": 515.03
 },
 {
 "p": 41,
 "who": "Walt",
-"text": "Daniel told the king so to his face. 'Thou art this head of gold.' Silver, the Medes and the Persians. Brass, Greece, Alexander's empire. Iron, Rome. Strongest of all of them. 'Breaketh in pieces and subdueth all things.'",
-"t0": 515.05,
-"t1": 530.67
+"text": "Daniel told the king so to his face. 'Thou art this head of gold.' Silver, the Medes and the Persians. Brass, Greece, Alexander's empire. Iron. Daniel doesn't name that one. Most who study it say Rome. Strongest of all of them. 'Breaketh in pieces and subdueth all things.'",
+"t0": 515.03,
+"t1": 533.7
 },
 {
 "p": 41,
 "who": "Kambria Narrator",
 "text": "He lowered his hand.",
-"t0": 530.67,
-"t1": 532.03
+"t0": 533.7,
+"t1": 535.06
 },
 {
 "p": 41,
 "who": "Walt",
-"text": "Every one of them came, just like he said. In order. Every one of them fell.",
-"t0": 532.03,
-"t1": 536.75
+"text": "Every one Daniel named came, just like he said. In order. Every one of them fell.",
+"t0": 535.06,
+"t1": 540.36
 },
 {
 "p": 42,
 "who": "Kambria",
 "text": "And the feet?",
-"t0": 537.2,
-"t1": 538.22
+"t0": 540.81,
+"t1": 541.83
 },
 {
 "p": 43,
 "who": "Kambria Narrator",
 "text": "Walt read it. *",
-"t0": 538.67,
-"t1": 539.77
+"t0": 542.28,
+"t1": 543.38
 },
 {
 "p": 43,
 "who": "Walt",
 "text": "And whereas thou sawest iron mixed with miry clay, they shall mingle themselves with the seed of men: but they shall not cleave one to another, even as iron is not mixed with clay.",
-"t0": 539.77,
-"t1": 551.46
+"t0": 543.38,
+"t1": 555.07
 },
 {
 "p": 43,
 "who": "Kambria Narrator",
 "text": "(Daniel 2:43)* He closed the Bible on his finger.",
-"t0": 551.46,
-"t1": 555.57
+"t0": 555.07,
+"t1": 559.18
 },
 {
 "p": 43,
 "who": "Walt",
 "text": "Nations making deals with nations. Treaties and unions and councils and boards. Everybody holding hands, and nobody standing in the truth. And the shepherds out front choosing it, saying right out loud He isn't coming back.",
-"t0": 555.57,
-"t1": 570.31
+"t0": 559.18,
+"t1": 573.92
 },
 {
 "p": 44,
 "who": "Kambria",
 "text": "Look at the boulder, Walt.",
-"t0": 570.76,
-"t1": 572.41
+"t0": 574.37,
+"t1": 576.02
 },
 {
 "p": 45,
 "who": "Walt",
 "text": "That's just a rock somebody set down.",
-"t0": 572.86,
-"t1": 575.48
+"t0": 576.47,
+"t1": 579.09
 },
 {
 "p": 46,
 "who": "Kambria",
 "text": "That's what I mean.",
-"t0": 575.93,
-"t1": 577.13
+"t0": 579.54,
+"t1": 580.74
 },
 {
 "p": 46,
 "who": "Kambria Narrator",
 "text": "Kambria was already writing.",
-"t0": 577.13,
-"t1": 578.84
+"t0": 580.74,
+"t1": 582.45
 },
 {
 "p": 46,
 "who": "Kambria",
 "text": "Every other piece of that image somebody carved and painted. That stone nobody made.",
-"t0": 578.84,
-"t1": 584.3
+"t0": 582.45,
+"t1": 587.91
 },
 {
 "p": 46,
 "who": "Kambria Narrator",
 "text": "*Thou sawest till that a stone was cut out without hands, which smote the image upon his feet that were of iron and clay, and brake them to pieces. (Daniel 2:34)*",
-"t0": 584.3,
-"t1": 595.88
+"t0": 587.91,
+"t1": 599.49
 },
 {
 "p": 47,
 "who": "Kambria Narrator",
 "text": "Walt looked at the boulder a long moment.",
-"t0": 596.33,
-"t1": 598.67
+"t0": 599.94,
+"t1": 602.28
 },
 {
 "p": 47,
 "who": "Walt",
 "text": "And it doesn't hit the head.",
-"t0": 598.67,
-"t1": 600.37
+"t0": 602.28,
+"t1": 603.98
 },
 {
 "p": 48,
 "who": "Kambria",
 "text": "It hits the feet. The last part. It waits until the very end.",
-"t0": 600.82,
-"t1": 604.83
+"t0": 604.43,
+"t1": 608.44
 },
 {
 "p": 49,
 "who": "Kambria Narrator",
 "text": "He opened the book again. *",
-"t0": 605.28,
-"t1": 606.82
+"t0": 608.89,
+"t1": 610.43
 },
 {
 "p": 49,
 "who": "Walt",
 "text": "And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed… it shall break in pieces and consume all these kingdoms, and it shall stand for ever.",
-"t0": 606.82,
-"t1": 618.33
+"t0": 610.43,
+"t1": 621.94
 },
 {
 "p": 49,
 "who": "Kambria Narrator",
 "text": "(Daniel 2:44)* He kept it open on his knee.",
-"t0": 618.33,
-"t1": 621.93
+"t0": 621.94,
+"t1": 625.54
 },
 {
 "p": 49,
 "who": "Walt",
 "text": "God keeps appointed times, Kambria. The spring feasts, He kept to the very day. The fall ones haven't been kept yet. Trumpets come first.",
-"t0": 621.93,
-"t1": 630.93
+"t0": 625.54,
+"t1": 634.54
 },
 {
 "p": 50,
 "who": "Kambria",
 "text": "Trumpets. So that's the next one on His calendar.",
-"t0": 631.38,
-"t1": 634.53
+"t0": 634.99,
+"t1": 638.14
 },
 {
 "p": 51,
 "who": "Walt",
 "text": "He's never been late for one. However late they suppose He is.",
-"t0": 634.98,
-"t1": 639.22
+"t0": 638.59,
+"t1": 642.83
 },
 {
 "p": 51,
 "who": "Kambria Narrator",
 "text": "He tapped the page.",
-"t0": 639.22,
-"t1": 640.57
+"t0": 642.83,
+"t1": 644.18
 },
 {
 "p": 51,
 "who": "Walt",
 "text": "Mind, I'm not giving you a day. Jesus said Himself, *But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.* I'm telling you the season.",
-"t0": 640.57,
-"t1": 652.23
+"t0": 644.18,
+"t1": 655.84
 },
 {
 "p": 52,
 "who": "Kambria",
 "text": "How do you know it's the season?",
-"t0": 652.68,
-"t1": 654.38
+"t0": 656.29,
+"t1": 657.99
 },
 {
 "p": 53,
 "who": "Kambria Narrator",
 "text": "He turned to the ninth chapter. *Seventy weeks are determined upon thy people… (Daniel 9:24)*",
-"t0": 654.83,
-"t1": 661.68
+"t0": 658.44,
+"t1": 665.29
 },
 {
 "p": 53,
 "who": "Walt",
-"text": "Weeks of years. Seven years to a week. Count sixty-nine of them from the order to rebuild Jerusalem's walls, on the Bible's calendar of three hundred and sixty days, and it lands on the spring the Lord rode into the city on a donkey. 'And after that shall Messiah be cut off.' Right on schedule.",
-"t0": 661.68,
-"t1": 680.86
+"text": "Weeks of years. Seven years to a week. Count sixty-nine of them from the order to rebuild Jerusalem's walls, on a year of three hundred and sixty days, the way many of us count it, and it lands on the spring the Lord rode into the city on a donkey. 'And after that shall Messiah be cut off.' Right on schedule.",
+"t0": 665.29,
+"t1": 684.64
 },
 {
 "p": 53,
 "who": "Kambria Narrator",
 "text": "He held up one finger.",
-"t0": 680.86,
-"t1": 682.4
+"t0": 684.64,
+"t1": 686.19
 },
 {
 "p": 53,
 "who": "Walt",
-"text": "That leaves one week. Seven years. And it hasn't happened yet.",
-"t0": 682.4,
-"t1": 686.21
+"text": "That leaves one week, the way I read it. Seven years. And it hasn't happened yet.",
+"t0": 686.19,
+"t1": 691.24
 },
 {
 "p": 54,
 "who": "Kambria",
 "text": "Why would God stop the count?",
-"t0": 686.66,
-"t1": 688.44
+"t0": 691.69,
+"t1": 693.47
 },
 {
 "p": 55,
 "who": "Walt",
 "text": "So the door could open to the rest of us. He didn't cast Israel away. He's holding their last week in His hand.",
-"t0": 688.89,
-"t1": 696.22
+"t0": 693.92,
+"t1": 701.25
 },
 {
 "p": 55,
 "who": "Kambria Narrator",
 "text": "Walt looked across the path at the gray boulder.",
-"t0": 696.22,
-"t1": 699.14
+"t0": 701.25,
+"t1": 704.17
 },
 {
 "p": 55,
 "who": "Walt",
 "text": "And when that last week is over, the stone comes.",
-"t0": 699.14,
-"t1": 702.41
+"t0": 704.17,
+"t1": 707.44
 },
 {
 "p": 56,
 "who": "Kambria Narrator",
 "text": "Across the path, the family from out of town was taking one more picture in front of the golden head. The little boy was making bunny ears behind his sister.",
-"t0": 702.86,
-"t1": 713.01
+"t0": 707.89,
+"t1": 718.05
 },
 {
 "p": 57,
 "who": "Kambria",
 "text": "That's the part nobody's selling tickets for,",
-"t0": 713.46,
-"t1": 715.97
+"t0": 718.5,
+"t1": 721.01
 },
 {
 "p": 57,
 "who": "Kambria Narrator",
 "text": "Kambria said.",
-"t0": 715.97,
-"t1": 717.07
+"t0": 721.01,
+"t1": 722.1
 },
 {
 "p": 59,
 "who": "Kambria Narrator",
 "text": "When Walt had his breath back, they walked west.",
-"t0": 719.12,
-"t1": 721.92
+"t0": 724.15,
+"t1": 726.96
 },
 {
 "p": 60,
 "who": "Kambria Narrator",
 "text": "It was slow going. He leaned hard on his cane and stopped every hundred yards to rest, and Kambria stopped with him and said nothing, knowing he would hate a fuss. They crossed Fourteenth Street at the light and came out onto the long open lawn that rose toward the Washington Monument.",
-"t0": 722.37,
-"t1": 739.95
+"t0": 727.41,
+"t1": 744.98
 },
 {
 "p": 61,
 "who": "Kambria Narrator",
 "text": "From there it filled half the sky: a plain white column rising straight up from the flat grass, with nothing beside it and nothing behind it but blue October sky. A ring of American flags snapped in the wind around its base. Kambria had driven past it ten thousand times. Until this fall, she had never given a thought to what it was.",
-"t0": 740.4,
-"t1": 762.21
+"t0": 745.43,
+"t1": 767.25
 },
 {
 "p": 62,
 "who": "Kambria Narrator",
 "text": "At the top of the rise she opened her notebook to a page marked with a paper clip and handed it to Walt. Across the top, in her own handwriting, was a verse, and in the margin beside it a page number with a small arrow, the way she cross-referenced everything, so that any line in the notebook could be followed to the page it answered.",
-"t0": 762.66,
-"t1": 782.84
+"t0": 767.7,
+"t1": 787.87
 },
 {
 "p": 63,
 "who": "Kambria Narrator",
 "text": "*Nebuchadnezzar the king made an image of gold, whose height was threescore cubits, and the breadth thereof six cubits: he set it up in the plain of Dura, in the province of Babylon. (Daniel 3:1)*",
-"t0": 783.29,
-"t1": 796.7
+"t0": 788.32,
+"t1": 801.74
 },
 {
 "p": 64,
 "who": "Kambria",
 "text": "Sixty high, and six wide,",
-"t0": 797.15,
-"t1": 799.1
+"t0": 802.19,
+"t1": 804.14
 },
 {
 "p": 64,
 "who": "Kambria Narrator",
 "text": "she said.",
-"t0": 799.1,
-"t1": 799.99
+"t0": 804.14,
+"t1": 805.03
 },
 {
 "p": 64,
 "who": "Kambria",
 "text": "Ten to one.",
-"t0": 799.99,
-"t1": 801.04
+"t0": 805.03,
+"t1": 806.08
 },
 {
 "p": 64,
 "who": "Kambria Narrator",
 "text": "She pointed.",
-"t0": 801.04,
-"t1": 802.12
+"t0": 806.08,
+"t1": 807.16
 },
 {
 "p": 64,
 "who": "Kambria",
 "text": "Five hundred and fifty-five feet tall. Fifty-five feet wide at the base. Ten to one. In inches, it's six thousand six hundred and sixty-five high. Not six-six-six-six. Less than an inch short.",
-"t0": 802.12,
-"t1": 815.86
+"t0": 807.16,
+"t1": 820.9
 },
 {
 "p": 64,
 "who": "Kambria Narrator",
 "text": "She almost smiled.",
-"t0": 815.86,
-"t1": 817.25
+"t0": 820.9,
+"t1": 822.29
 },
 {
 "p": 64,
 "who": "Kambria",
 "text": "Man always comes up a little short.",
-"t0": 817.25,
-"t1": 819.44
+"t0": 822.29,
+"t1": 824.48
 },
 {
 "p": 65,
 "who": "Kambria Narrator",
 "text": "Walt looked at her over his glasses.",
-"t0": 819.89,
-"t1": 822.15
+"t0": 824.93,
+"t1": 827.19
 },
 {
 "p": 65,
 "who": "Walt",
 "text": "Careful with that,",
-"t0": 822.15,
-"t1": 823.36
+"t0": 827.19,
+"t1": 828.4
 },
 {
 "p": 65,
 "who": "Kambria Narrator",
 "text": "he said.",
-"t0": 823.36,
-"t1": 824.25
+"t0": 828.4,
+"t1": 829.28
 },
 {
 "p": 65,
 "who": "Walt",
 "text": "Folks have made that monument say a lot of things.",
-"t0": 824.25,
-"t1": 827.51
+"t0": 829.28,
+"t1": 832.55
 },
 {
 "p": 66,
 "who": "Kambria",
 "text": "I know. I checked it twice.",
-"t0": 827.96,
-"t1": 829.98
+"t0": 833.0,
+"t1": 835.01
 },
 {
 "p": 66,
 "who": "Kambria Narrator",
 "text": "She showed him the bottom of the page, where she had written it in letters smaller than the rest: *Not proof. A picture.*",
-"t0": 829.98,
-"t1": 836.97
+"t0": 835.01,
+"t1": 842.01
 },
 {
 "p": 66,
 "who": "Kambria",
 "text": "But listen, Walt. In Daniel 2 the image is a dream. In Daniel 3 it isn't a dream anymore. The king woke up and built one, in the capital of the strongest empire on earth, and called every ruler to come and stand in front of it. And when the music played, everybody had to bow down.",
-"t0": 836.97,
-"t1": 856.13
+"t0": 842.01,
+"t1": 861.17
 },
 {
 "p": 67,
 "who": "Walt",
 "text": "And three of them wouldn't,",
-"t0": 856.58,
-"t1": 858.31
+"t0": 861.62,
+"t1": 863.35
 },
 {
 "p": 67,
 "who": "Kambria Narrator",
 "text": "Walt said.",
-"t0": 858.31,
-"t1": 859.28
+"t0": 863.35,
+"t1": 864.32
 },
 {
 "p": 68,
 "who": "Kambria",
 "text": "And three of them wouldn't.",
-"t0": 859.73,
-"t1": 861.16
+"t0": 864.77,
+"t1": 866.2
 },
 {
 "p": 68,
 "who": "Kambria Narrator",
 "text": "She looked up at the tall white column against the sky.",
-"t0": 861.16,
-"t1": 864.29
+"t0": 866.2,
+"t1": 869.33
 },
 {
 "p": 68,
 "who": "Kambria",
 "text": "And the king threw them into the fire.",
-"t0": 864.29,
-"t1": 866.34
+"t0": 869.33,
+"t1": 871.37
 },
 {
 "p": 69,
 "who": "Kambria Narrator",
 "text": "They stood at the top of the long lawn, an old man in a tweed cap and a tired scientist in a fleece jacket with her agency badge still clipped to it, and looked up at it. Tourists walked around them. A park ranger was leading a school group toward the entrance, and the children's voices carried up the hill, high and bright.",
-"t0": 866.79,
-"t1": 886.79
+"t0": 871.82,
+"t1": 891.82
 },
 {
 "p": 70,
 "who": "Kambria Narrator",
 "text": "The sun was warm on her face, and she was shivering.",
-"t0": 887.24,
-"t1": 890.37
+"t0": 892.27,
+"t1": 895.39
 },
 {
 "p": 71,
 "who": "Kambria Narrator",
 "text": "She had read these chapters a hundred times at Angela's dinner table. They had always been stories about a long time ago, in a country far away. Now she was standing in the middle of them.",
-"t0": 890.82,
-"t1": 902.9
+"t0": 895.84,
+"t1": 907.92
 },
 {
 "p": 72,
 "who": "Kambria Narrator",
 "text": "Beside her Walt leaned on his cane with both hands and looked at the monument.",
-"t0": 903.35,
-"t1": 908.2
+"t0": 908.37,
+"t1": 913.22
 },
 {
 "p": 73,
 "who": "Walt",
 "text": "Kambria,",
-"t0": 908.65,
-"t1": 909.64
+"t0": 913.67,
+"t1": 914.66
 },
 {
 "p": 73,
 "who": "Kambria Narrator",
 "text": "he said.",
-"t0": 909.64,
-"t1": 910.52
+"t0": 914.66,
+"t1": 915.55
 },
 {
 "p": 73,
 "who": "Walt",
 "text": "What's going on with Daniel?",
-"t0": 910.52,
-"t1": 912.44
+"t0": 915.55,
+"t1": 917.47
 },
 {
 "p": 74,
 "who": "Kambria Narrator",
 "text": "She turned and looked at him. His face had gone ashen under the brim of his cap, and his eyes were wet, and she understood that he had been carrying this alone for years, at that dinner table across the street from Ezra's house, with his three newspapers and his black Bible side by side.",
-"t0": 912.89,
-"t1": 930.72
+"t0": 917.92,
+"t1": 935.74
 },
 {
 "p": 75,
 "who": "Kambria",
 "text": "You noticed it too,",
-"t0": 931.17,
-"t1": 932.41
+"t0": 936.19,
+"t1": 937.44
 },
 {
 "p": 75,
 "who": "Kambria Narrator",
 "text": "she said.",
-"t0": 932.41,
-"t1": 933.3
+"t0": 937.44,
+"t1": 938.33
 },
 {
 "p": 77,
 "who": "Kambria Narrator",
 "text": "She drove him home a little after two.",
-"t0": 935.35,
-"t1": 937.61
+"t0": 940.38,
+"t1": 942.64
 },
 {
 "p": 78,
 "who": "Kambria Narrator",
 "text": "As she turned onto their street, she saw that Ezra's truck was back in the driveway. Parked behind it, at the curb, nosed out toward the street for a quick exit, was a small silver car she didn't recognize. As she slowed to let Walt out across the street, the sun caught the car's rearview mirror, and she saw that something was hanging from it: a thin red string, knotted three times.",
-"t0": 938.06,
-"t1": 962.88
+"t0": 943.09,
+"t1": 967.91
 },
 {
 "p": 79,
 "who": "Kambria Narrator",
 "text": "Kambria stared at it.",
-"t0": 963.33,
-"t1": 964.82
+"t0": 968.36,
+"t1": 969.85
 },
 {
 "p": 80,
 "who": "Kambria Narrator",
 "text": "She knew that string. She had seen one just like it, knotted three times, on Celeste's wrist on Tuesdays on the sixth floor.",
-"t0": 965.27,
-"t1": 973.11
+"t0": 970.3,
+"t1": 978.14
 },
 {
 "p": 81,
 "who": "Kambria Narrator",
 "text": "Then she told herself that a lot of people wore red strings now, and that it was none of her business who parked on Ezra's street, and that she was tired and imagining things. But before she got out of the car, she lifted her phone and photographed the silver car's license plate. She helped Walt up his front steps and waited until he had his door unlocked. When she came back down to her car, she did not look across the street again.",
-"t0": 973.56,
-"t1": 999.15
+"t0": 978.59,
+"t1": 1004.17
 },
 {
 "p": 83,
 "who": "Kambria Narrator",
 "text": "That night, at her own dinner table, she opened the notebook and read over everything she had written that day. Then she took her phone out to check the time, and saw the notification she had been getting every few days since May.",
-"t0": 1001.2,
-"t1": 1014.53
+"t0": 1006.22,
+"t1": 1019.56
 },
 {
 "p": 84,
 "who": "Kambria Narrator",
 "text": "Jalen's video had passed six hundred and forty thousand views.",
-"t0": 1014.98,
-"t1": 1019.05
+"t0": 1020.01,
+"t1": 1024.08
 },
 {
 "p": 85,
 "who": "Kambria Narrator",
 "text": "She opened it and read the newest comments. A grandmother in Manila. A soldier in Germany. A boy in Nairobi who wrote that he had never cried in front of anyone before. A sound engineer in Lisbon who wrote, in two lines, that whoever recorded that room had done something rare: they had left the silence in. She read them all. Under the video, again and again, in a dozen languages, strangers asked the same question: who was the someone who wasn't there? Most of them guessed it was his mother. Kambria knew it was not the only answer. Then she pushed the phone aside and picked up her pen.",
-"t0": 1019.5,
-"t1": 1056.56
+"t0": 1024.53,
+"t1": 1061.58
 },
 {
 "p": 86,
 "who": "Kambria Narrator",
 "text": "Under the numbers and the verses and the date the sign had gotten wrong, she wrote:",
-"t0": 1057.01,
-"t1": 1062.08
+"t0": 1062.03,
+"t1": 1067.11
 },
 {
 "p": 87,
 "who": "Kambria Narrator",
 "text": "*They have the date wrong. They have the ending right.*",
-"t0": 1062.53,
-"t1": 1065.53
+"t0": 1067.56,
+"t1": 1070.55
 },
 {
 "p": 88,
 "who": "Kambria Narrator",
 "text": "*\"And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed…\" (Daniel 2:44)*",
-"t0": 1065.98,
-"t1": 1073.75
+"t0": 1071.0,
+"t1": 1078.77
 },
 {
 "p": 89,
 "who": "Kambria Narrator",
 "text": "She read the words until she could have recited them. Then she wrote one more line beneath them, and drew a box around it, as Angela did.",
-"t0": 1074.2,
-"t1": 1083.2
+"t0": 1079.22,
+"t1": 1088.22
 },
 {
 "p": 90,
 "who": "Kambria Narrator",
 "text": "*The stone is coming.*",
-"t0": 1083.65,
-"t1": 1084.96
+"t0": 1088.67,
+"t1": 1089.98
 }
 ]
 }
