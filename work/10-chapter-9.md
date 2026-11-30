@@ -80,7 +80,7 @@ They sat on a bench across the path, and Walt took a small black Bible out of th
 
 *This image's head was of fine gold, his breast and his arms of silver, his belly and his thighs of brass, His legs of iron, his feet part of iron and part of clay. (Daniel 2:32-33)*
 
-"Head of gold. Babylon." He pointed up with one crooked finger. "Daniel told the king so to his face. 'Thou art this head of gold.' Silver, the Medes and the Persians. Brass, Greece, Alexander's empire. Iron, Rome. Strongest of all of them. 'Breaketh in pieces and subdueth all things.'" He lowered his hand. "Every one of them came, just like he said. In order. Every one of them fell."
+"Head of gold. Babylon." He pointed up with one crooked finger. "Daniel told the king so to his face. 'Thou art this head of gold.' Silver, the Medes and the Persians. Brass, Greece, Alexander's empire. Iron. Daniel doesn't name that one. Most who study it say Rome. Strongest of all of them. 'Breaketh in pieces and subdueth all things.'" He lowered his hand. "Every one Daniel named came, just like he said. In order. Every one of them fell."
 
 "And the feet?"
 
@@ -104,7 +104,7 @@ He opened the book again. *"And in the days of these kings shall the God of heav
 
 "How do you know it's the season?"
 
-He turned to the ninth chapter. *Seventy weeks are determined upon thy people… (Daniel 9:24)* "Weeks of years. Seven years to a week. Count sixty-nine of them from the order to rebuild Jerusalem's walls, on the Bible's calendar of three hundred and sixty days, and it lands on the spring the Lord rode into the city on a donkey. 'And after that shall Messiah be cut off.' Right on schedule." He held up one finger. "That leaves one week. Seven years. And it hasn't happened yet."
+He turned to the ninth chapter. *Seventy weeks are determined upon thy people… (Daniel 9:24)* "Weeks of years. Seven years to a week. Count sixty-nine of them from the order to rebuild Jerusalem's walls, on a year of three hundred and sixty days, the way many of us count it, and it lands on the spring the Lord rode into the city on a donkey. 'And after that shall Messiah be cut off.' Right on schedule." He held up one finger. "That leaves one week, the way I read it. Seven years. And it hasn't happened yet."
 
 "Why would God stop the count?"
 

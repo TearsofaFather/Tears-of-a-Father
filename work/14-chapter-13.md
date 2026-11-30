@@ -124,7 +124,7 @@ Her tone stopped his smiling. Then the smile came back, thinner. He turned his g
 
 "Go on, then."
 
-"The Council in Jerusalem. The committee they left sitting there, writing one law for every nation on earth. Daniel saw it. Walt worked out the rest on a bench across from that statue on the Mall." She kept her voice low and plain. "Jesus is coming back, Elijah. Not someday. Soon. And there's a day when it'll be too late to get ready. This isn't that day. That's why I'm sitting on this stool."
+"The Council in Jerusalem. The committee they left sitting there, writing one law for every nation on earth. I believe Daniel saw where this goes. Walt worked out the rest on a bench across from that statue on the Mall." She kept her voice low and plain. "Jesus is coming back, Elijah. Not someday. Soon. And there's a day when it'll be too late to get ready. This isn't that day. That's why I'm sitting on this stool."
 
 Elijah listened all the way through. He never once reached for his glass. When she was done he said nothing. Over the register, Sal had the news on with the sound up. He had kept the sound up since the summer. An earthquake had struck a mountain town in Peru during the Sunday Mass, and the bell tower of the old church lay across the plaza in pieces. Men in hard hats were passing stones hand to hand, and women stood behind the tape with their rosaries, waiting for names. Beneath the pictures, the crawl went on by itself without anyone reading it: Iran, the flu, a ferry lost off Manila.
 

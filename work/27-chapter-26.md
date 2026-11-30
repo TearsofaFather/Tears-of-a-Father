@@ -102,7 +102,7 @@ So Ezra told him.
 
 He had no notebooks with him and no Bible, only what he had read in the last two nights, and what Angela had said to him on a hospice bed, and what Kambria had shouted at him through a screen door. He told it badly, out of order, and he had to stop twice because he had lost the next part.
 
-"They didn't die, Eli. They were taken. Jesus said He'd come back for His own. The dead in Christ first, and then the ones alive, caught up in a moment, in the twinkling of an eye. That sound, that was the trumpet. Angela wrote it down. Kambria wrote it down. They told me at my own table and I made jokes. Thursday morning, at first light, on an ordinary day." He stopped. "And it's not over. The door stays open a little while after. Angela wrote that. Whoever calls on His name."
+"They didn't die, Eli. They were taken. Jesus said He'd come back for His own. The dead in Christ first, and then the ones alive, caught up in a moment, in the twinkling of an eye. That sound, that was the trumpet. Angela wrote it down. Kambria wrote it down. They told me at my own table and I made jokes. Thursday morning, at first light, on an ordinary day." He stopped. "And it's not over. Angela wrote it down: *whosoever shall call upon the name of the Lord shall be saved.* (Romans 10:13) Whosoever, Eli."
 
 "Whoever?" Elijah said.
 
@@ -512,7 +512,7 @@ Nina faded it down under his voice after the first minute, as they had practiced
 
 Ezra lifted the microphone. His hand was shaking. He held it with both hands.
 
-"My name is Ezra," he said. "That's my son you're hearing. His name is Jalen. He was eighteen. He was taken on Thursday morning, weeks ago, with his little sister, and his mother before them, and a lot of people you loved too. I know where they went. I know why. I know what's coming next, and I know it's not too late. I'm going to read to you. I'm going to read you what two women wrote down before any of this happened, every word of it, and the Book they got it out of. I'm going to do it every night at nine o'clock, as long as I can. I'm a carpenter. I'm not a preacher. I don't know much. But I can read."
+"My name is Ezra," he said. "That's my son you're hearing. His name is Jalen. He was eighteen. He was taken on Thursday morning, weeks ago, with his little sister, and his mother before them, and a lot of people you loved too. I know where they went. I know why. I don't know everything that's coming, but I know what the Book says, and I know it's not too late. I'm going to read to you. I'm going to read you what two women wrote down before any of this happened, every word of it, and the Book they got it out of. I'm going to do it every night at nine o'clock, as long as I can. I'm a carpenter. I'm not a preacher. I don't know much. But I can read."
 
 He opened the red notebook on his knee, to the first page.
 

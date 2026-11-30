@@ -64,7 +64,7 @@ Walt looked down at the Bible lying open beside the paper. He had been reading t
 
 *Surely the Lord GOD will do nothing, but he revealeth his secret unto his servants the prophets. (Amos 3:7)*
 
-He looked from the verse to the newspaper and back again. Jerusalem. A covenant for the nations. A lamp for the children of Abraham. One ledger for the world. Every bit of it was printed in that small black book in his hand, and had been for two and a half thousand years, and every bit of it was on the front of the morning paper.
+He looked from the verse to the newspaper and back again. Jerusalem. A covenant for the nations. A lamp for the children of Abraham. One ledger for the world. To Walt, every bit of it read like that small black book in his hand, written two and a half thousand years ago, and every bit of it was on the front of the morning paper.
 
 \* \* \*
 

@@ -88,7 +88,7 @@ They stood where they had always stood, side by side on the bare stone, barefoot
 
 And the old men were speaking. One and then the other, in Hebrew and then in English and then in some language Nina could not place, their voices carrying across the whole plaza without any microphone.
 
-"*Remember ye not the former things,*" the taller one said, "*neither consider the things of old.*" He lifted his arm toward the temple above him. "You have built a house with your hands. You have laid the stones, and set up the altar, and you offer the blood of bulls and goats. And the Lamb of God, whose blood was shed once for all, you have left out of it."
+"*Neither by the blood of goats and calves,*" the taller one said, "*but by his own blood he entered in once into the holy place, having obtained eternal redemption for us.*" He lifted his arm toward the temple above him. (Hebrews 9:12) "You have built a house with your hands, and laid the stones, and set up the altar. And the Lamb of God, whose blood was shed once for all, you have left out of it."
 
 A bottle sailed over the barricade and shattered thirty feet from his feet. He did not look at it.
 

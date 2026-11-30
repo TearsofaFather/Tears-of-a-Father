@@ -2,7 +2,7 @@
 
 > *After many days thou shalt be visited: in the latter years thou shalt come into the land that is brought back from the sword, and is gathered out of many people, against the mountains of Israel, which have been always waste…* — Ezekiel 38:8
 
-**Word study: *latter* — אַחֲרִית** Hebrew *acharith* (Strong's H319). The last part, the end, what comes after. It is the word Moses used for "the latter days," and the word Job used when God blessed "the latter end of Job more than his beginning." It does not mean someday. It means the closing chapter of a story God has already begun.
+**Word study: *latter* — אַחֲרִית** Hebrew *acharith* (Strong's H319). The last part, the end, what comes after. It is the word Moses used for "the latter days," and the word Job used when God blessed "the latter end of Job more than his beginning." It looks to the end of a matter, the last part of what God has begun.
 
 *Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him… And I will turn thee back, and put hooks into thy jaws, and I will bring thee forth, and all thine army, horses and horsemen, all of them clothed with all sorts of armour, even a great company with bucklers and shields, all of them handling swords…* (Ezekiel 38:2, 4)
 
